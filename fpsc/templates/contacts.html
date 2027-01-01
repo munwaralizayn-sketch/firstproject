@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+            margin: 0;
+            padding: 40px 15px;
+        }
+
+        .container {
+            max-width: 550px;
+            background: white;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #0002;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            background: #2563eb;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 7px;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .languages {
+            margin-top: 25px;
+        }
+
+        .languages p {
+            background: #eff6ff;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .link {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Contact Us</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Name</label>
+        <input type="text" name="name"
+        placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" name="email"
+        placeholder="Enter your email" required>
+
+        <label>Message</label>
+        <textarea name="message"
+        placeholder="Write your message" required></textarea>
+
+        <button type="submit">Submit Form</button>
+
+    </form>
+
+    <div class="languages">
+        <h2>Programming Languages</h2>
+
+        {% for language in languages %}
+            <p>{{ language }}</p>
+        {% endfor %}
+    </div>
+
+    <div class="link">
+        <a href="/aboutus/">About Us</a>
+    </div>
+
+</div>
+
+</body>
+</html>
