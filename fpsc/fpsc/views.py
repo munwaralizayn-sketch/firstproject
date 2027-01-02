@@ -147,3 +147,6 @@ def student_details(request, student_id):
     return render(request, 'student_details.html', {
         'student': student
     })
+
+def newpage(request):
+    return render(request, 'newpage.html')
