@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263b64;
+        }
+
+        p {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        strong {
+            color: #263b64;
+        }
+
+        a {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Details</h1>
+
+        <p><strong>Name:</strong> {{ student.name }}</p>
+
+        <p><strong>Roll Number:</strong> {{ student.roll_no }}</p>
+
+        <p><strong>Course:</strong> {{ student.course }}</p>
+
+        <p><strong>Semester:</strong> {{ student.semester }}</p>
+
+        <p><strong>Age:</strong> {{ student.age }}</p>
+
+        <p><strong>Gender:</strong> {{ student.gender }}</p>
+
+        <p><strong>Email:</strong> {{ student.email }}</p>
+
+        <p><strong>Phone:</strong> {{ student.phone }}</p>
+
+        <p><strong>Address:</strong> {{ student.address }}</p>
+
+        <p><strong>Date of Birth:</strong> {{ student.dob }}</p>
+
+        <p><strong>Hobbies:</strong> {{ student.hobbies }}</p>
+
+        <p><strong>Bio:</strong> {{ student.bio }}</p>
+
+        <a href="{% url 'students' %}">Back to Students</a>
+
+    </div>
+
+</body>
+</html>

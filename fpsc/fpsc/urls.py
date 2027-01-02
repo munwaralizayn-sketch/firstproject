@@ -29,7 +29,12 @@ urlpatterns = [
     path('success/', views.success, name='success'),
 
     path('aboutus/', views.aboutus, name='aboutus'),
-]
 
+    # Students Page
+    path('students/', views.students, name='students'),
+
+    # Student Details Page
+    path('students/<int:student_id>/', views.student_details, name='student_details'),
+]
 
 
