@@ -35,6 +35,7 @@ urlpatterns = [
 
     # Student Details Page
     path('students/<int:student_id>/', views.student_details, name='student_details'),
+    path('newpage/', views.newpage, name='newpage'),
 ]
 
 
